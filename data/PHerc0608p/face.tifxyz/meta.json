@@ -1,0 +1,10 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0608p_exposed_face",
+ "scale": [
+  0.0625,
+  0.0625
+ ],
+ "volume": "20261230001235-2.396um-0.2m-76keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr"
+}

@@ -1,0 +1,7 @@
+numpy
+scipy
+opencv-python-headless
+tifffile
+zarr>=3
+urllib3
+vc-delta3d

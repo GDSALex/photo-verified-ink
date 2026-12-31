@@ -1,0 +1,25 @@
+{
+ "PHerc1756p": {
+  "mesh": "https://scrollprize.org/img/data_browser/meshes/PHerc1756p.ply",
+  "texture": "https://scrollprize.org/img/data_browser/meshes/PHerc1756p.webp",
+  "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1756p/volumes/20261229130902-2.396um-0.2m-76keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "voxel_um": 2.396, "side": "-y", "mirror": true, "threshold": 62,
+  "box": [80, 1010, 150, 930],
+  "points": {"photo": [[325, 0], [495, 770], [300, 262], [385, 312], [430, 362]], "scan": [[365, 78], [780, 1040], [335, 402], [430, 440], [502, 490]]},
+  "letters": [
+   {"name": "eta", "box": [282, 108, 338, 200]}, {"name": "omicron", "box": [340, 155, 388, 218]}, {"name": "arc", "box": [432, 238, 484, 292]},
+   {"name": "omicron-top", "box": [312, 22, 356, 64]}, {"name": "tau-top", "box": [360, 55, 402, 92]},
+   {"name": "alpha-low", "box": [125, 395, 170, 460]}, {"name": "round-low", "box": [145, 515, 195, 575]}]
+ },
+ "PHerc0608p": {
+  "mesh": "https://scrollprize.org/img/data_browser/meshes/PHerc0608p.ply",
+  "texture": "https://scrollprize.org/img/data_browser/meshes/PHerc0608p.webp",
+  "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0608p/volumes/20261230001235-2.396um-0.2m-76keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "voxel_um": 2.396, "side": "+y", "mirror": false, "threshold": 62,
+  "box": [760, 1330, 190, 850],
+  "points": {"photo": [[350, 747.5], [375, 622.5], [306, 952.5], [170, 767.5], [222.5, 595], [217.5, 627.5]], "scan": [[480.8, 1055.4], [517.7, 898.5], [430.8, 1311.5], [246, 1069], [324.6, 853.8], [325.4, 901.5]]},
+  "letters": [
+   {"name": "1", "box": [280, 755, 325, 880]}, {"name": "2", "box": [375, 765, 425, 890]}, {"name": "3", "box": [385, 725, 440, 785]},
+   {"name": "4", "box": [460, 765, 510, 875]}, {"name": "5", "box": [375, 680, 440, 722]}]
+ }
+}
