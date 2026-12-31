@@ -64,7 +64,7 @@ Agreement between each ink map and the photographed letters, in place and with t
     python photoink.py export PHerc1756p      # surface, photograph and letters on the same grid
     python photoink.py score  PHerc1756p MY_MAP.png
 
-It downloads what it needs from the open data: about 45 seconds for the first step with PHerc1756p and 2 minutes with PHerc0608p, from a few seconds to some three minutes for the rest. No graphics card.
+It downloads what it needs from the open data: about 45 seconds for the first step with PHerc1756p and 2 minutes with PHerc0608p, up to four minutes for the rest. No graphics card.
 
 **To try your reader**, read `data/PIECE/face.tifxyz` as any other surface, save the map with the shape of the grid (or a multiple of it) and use `score`. White is ink; with
 `--dark-is-ink`, black. `figure.py` makes images like the one above.
